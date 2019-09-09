@@ -1,6 +1,6 @@
 **papers related to superoptimization and randomization of WASM**
 
-----------------
+***
 
 Moving GDocs notes on related works:
 
@@ -20,13 +20,13 @@ Moving GDocs notes on related works:
 - 1987
   - [Superoptimizer](https://dl.acm.org/citation.cfm?id=36194): a look at the smallest program (Seed)
 
-----------------
+***
 
 Make jit-spray great again
 https://www.usenix.org/system/files/conference/woot18/woot18-paper-gawlik.pdf
 
 "As the source code is shared between ASM.JS and WebAssembly, this defense scheme (also known as allocation randomization) is also used for WebAssembly code allocations in Mozilla Firefox"
 
-----------------
+***
 
 [SOIL](https://soil-initiative.org/)  Single Open Intermediate Language project
