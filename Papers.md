@@ -1,4 +1,4 @@
-# papers related to superoptimization and randomization of WASM
+**papers related to superoptimization and randomization of WASM**
 
 ----------------
 
